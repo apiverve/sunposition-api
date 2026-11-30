@@ -26,7 +26,7 @@ class SunpositionAPIClient:
     VALIDATION_RULES = {
         "lat": {"type": "number", "required": True, "min": -90, "max": 90},
         "lon": {"type": "number", "required": True, "min": -180, "max": 180},
-        "date": {"type": "string", "required": False, "format": "date"},
+        "date": {"type": "string", "required": False, "format": "datetime"},
         "time": {"type": "string", "required": False, "format": "time"},
         "timezone": {"type": "string", "required": False, "format": "timezone"}
     }
