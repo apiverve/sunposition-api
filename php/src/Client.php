@@ -36,7 +36,7 @@ class Client
     private const VALIDATION_RULES = [
         'lat' => ['type' => 'number', 'required' => true, 'min' => -90, 'max' => 90],
         'lon' => ['type' => 'number', 'required' => true, 'min' => -180, 'max' => 180],
-        'date' => ['type' => 'string', 'required' => false, 'format' => 'date'],
+        'date' => ['type' => 'string', 'required' => false, 'format' => 'datetime'],
         'time' => ['type' => 'string', 'required' => false, 'format' => 'time'],
         'timezone' => ['type' => 'string', 'required' => false, 'format' => 'timezone']
     ];
