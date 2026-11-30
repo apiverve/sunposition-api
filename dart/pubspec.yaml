@@ -1,0 +1,16 @@
+name: apiverve_sunposition
+description: "Sun Position calculates the sun altitude and azimuth, plus compass bearing, for any geographic coordinates and time. Provide latitude and longitude to read sun elevation angles and daylight status; paid plans add panel aiming angles and shadow ratios."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/sunposition?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/sunposition-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
