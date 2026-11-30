@@ -19,7 +19,7 @@ module APIVerve
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'lat' => { type: 'number', required: true, min: -90, max: 90 }, 'lon' => { type: 'number', required: true, min: -180, max: 180 }, 'date' => { type: 'string', required: false, format: 'date' }, 'time' => { type: 'string', required: false, format: 'time' }, 'timezone' => { type: 'string', required: false, format: 'timezone' } }
+      VALIDATION_RULES = { 'lat' => { type: 'number', required: true, min: -90, max: 90 }, 'lon' => { type: 'number', required: true, min: -180, max: 180 }, 'date' => { type: 'string', required: false, format: 'datetime' }, 'time' => { type: 'string', required: false, format: 'time' }, 'timezone' => { type: 'string', required: false, format: 'timezone' } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {
